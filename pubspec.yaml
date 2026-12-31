@@ -1,12 +1,18 @@
 name: template
-description: A sample command-line application.
-version: 1.0.0
+description: A starting point for a Ratel backend application.
+publish_to: none
+version: 0.1.0
 
 environment:
-  sdk: ^3.7.3
+  sdk: ^3.6.0
 
 dependencies:
-  ratel: ^1.0.3
+  ratel:
+    git:
+      url: https://github.com/Ratel-Dart/Ratel.git
+      path: packages/ratel
+      ref: main
 
 dev_dependencies:
-  lints: ^5.0.0
+  lints: ^4.0.0
+  test: ^1.25.0
